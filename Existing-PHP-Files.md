@@ -11,3 +11,7 @@ The PHP files suggest a multi-role architecture with distinct dashboards and fun
 ### Utility/System: 
 analytics_reports.php, config.php, forgot_password.php, help_center.php, index.php, logout.php, notifications.php, settings.php, sidebar.php, user_activity.php
 
+### Assets
+
+Image files like logo.png, logo1.png, and peer-logo.jpg are available for branding.
+
